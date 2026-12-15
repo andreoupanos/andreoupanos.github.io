@@ -12,10 +12,14 @@ With Vladas Pipiras and Changryong Baek
 With Vladas Pipiras and Changryong Baek  
 *In preparation*
 
+### Network Priors for Bayesian Vector Autoregressions with Stochastic Volatility
+With Eric Ghysels<br>
+[*Submitted*](https://arxiv.org/abs/2612.21755)
+
 ### Measuring and Explaining Economic Uncertainty Across US States and Metropolitan Areas
 With Gerald D. Cohen, Eric Ghysels, Cody Morris, Xinglin Li, and Jieyao Wang<br>
 *Submitted*
 
-### Opinion dynamics on non-sparse networks with community structure  
-With Mariana Olvera-Cravioto  
-[arXiv Link](https://arxiv.org/abs/2401.04598) 
+### Opinion dynamics on non-sparse networks with community structure
+With Mariana Olvera-Cravioto<br>
+[*Submitted*](https://arxiv.org/abs/2401.04598)
